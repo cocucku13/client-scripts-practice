@@ -1,5 +1,10 @@
 # Учёт успеваемости
 
+## Ссылки
+
+- [Исходники на GitHub](https://github.com/cocucku13/client-scripts-practice/tree/main/01-grades)
+- [Демо на GitHub Pages](https://cocucku13.github.io/client-scripts-practice/01-grades/)
+
 Откройте `index.html` в браузере, затем DevTools → Console.
 
 Система выводит имя, группу, среднее и статус пяти студентов. `reduce` суммирует оценки, `map` получает средние студентов, а `filter` отбирает результаты от 85. Средний балл группы считается по средним баллам студентов. Результат для пустого массива — 0.

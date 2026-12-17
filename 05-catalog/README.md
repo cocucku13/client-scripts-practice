@@ -1,5 +1,10 @@
 # Каталог товаров
 
+## Ссылки
+
+- [Исходники на GitHub](https://github.com/cocucku13/client-scripts-practice/tree/main/05-catalog)
+- [Демо на GitHub Pages](https://cocucku13.github.io/client-scripts-practice/05-catalog/)
+
 Запустите через Live Server или выполните `python -m http.server 8000` в папке проекта и откройте `http://localhost:8000`.
 
 `data.js` содержит восемь товаров. `ui.js` строит карточки и список категорий. `app.js` подключает оба модуля и обновляет каталог при поиске, выборе категории и сортировке. Все три условия применяются одновременно, порядок исходного массива остаётся прежним.

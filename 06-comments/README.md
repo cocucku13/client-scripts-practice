@@ -1,5 +1,10 @@
 # Безопасная доска комментариев
 
+## Ссылки
+
+- [Исходники на GitHub](https://github.com/cocucku13/client-scripts-practice/tree/main/06-comments)
+- [Демо на GitHub Pages](https://cocucku13.github.io/client-scripts-practice/06-comments/)
+
 Откройте `index.html`. Форма проверяет имя и комментарий после удаления пробелов по краям. Текст выводится через `textContent`. Карточки создаются через DOM, при удалении меняются список и счётчик. Записи хранятся в памяти открытой страницы.
 
 ## Проверка в Brave

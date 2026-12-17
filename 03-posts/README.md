@@ -1,5 +1,10 @@
 # Доска публикаций
 
+## Ссылки
+
+- [Исходники на GitHub](https://github.com/cocucku13/client-scripts-practice/tree/main/03-posts)
+- [Демо на GitHub Pages](https://cocucku13.github.io/client-scripts-practice/03-posts/)
+
 Запустите локальный сервер, например командой `python -m http.server 8000` из этой папки. Откройте `http://localhost:8000`. Для запросов нужен интернет.
 
 Кнопка загрузки делает GET первых пяти записей. Форма отправляет POST с заголовком и текстом и выводит ID из ответа. JSONPlaceholder имитирует создание публикации. Пока запрос выполняется, его кнопка отключена. После ошибки запрос можно повторить.

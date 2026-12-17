@@ -1,5 +1,10 @@
 # Учёт расходов
 
+## Ссылки
+
+- [Исходники на GitHub](https://github.com/cocucku13/client-scripts-practice/tree/main/02-expenses)
+- [Демо на GitHub Pages](https://cocucku13.github.io/client-scripts-practice/02-expenses/)
+
 Откройте `index.html`. Форма добавляет расход без перезагрузки. Сумма хранится в копейках, сводка считает все расходы. Поиск по части названия меняет список, а кнопка удаления обновляет список и сводку. Данные хранятся в памяти открытой страницы.
 
 ## Проверка в Brave

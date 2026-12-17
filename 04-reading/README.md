@@ -1,5 +1,10 @@
 # Список для чтения
 
+## Ссылки
+
+- [Исходники на GitHub](https://github.com/cocucku13/client-scripts-practice/tree/main/04-reading)
+- [Демо на GitHub Pages](https://cocucku13.github.io/client-scripts-practice/04-reading/)
+
 Откройте папку в VS Code и запустите `index.html` через Live Server. Для локальной проверки также подходит HTTP-сервер на localhost.
 
 Название после обрезки пробелов должно быть непустым. У записи есть уникальный ID и статус. Список и фильтр записываются под отдельными ключами в Local Storage. Черновик формы восстанавливается из Session Storage и удаляется после добавления записи.
