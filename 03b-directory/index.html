@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Справочник пользователей</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main>
+    <h1>Справочник пользователей</h1>
+<button id="load">Загрузить пользователей</button>
+<label for="search">Поиск по имени</label><input id="search" type="search">
+<p id="status" role="status"></p>
+<section id="users" aria-label="Пользователи"></section>
+<section aria-labelledby="posts-heading">
+  <h2 id="posts-heading">Публикации</h2><div id="posts"></div>
+</section>
+  </main>
+</body>
+</html>

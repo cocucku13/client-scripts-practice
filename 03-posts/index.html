@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Доска публикаций</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main>
+    <h1>Доска публикаций</h1>
+<button id="load">Загрузить публикации</button>
+<p id="status" role="status"></p>
+<section id="posts" aria-label="Полученные публикации"></section>
+<form id="post-form" novalidate>
+  <label for="title">Заголовок</label><input id="title" required>
+  <label for="body">Текст</label><textarea id="body" required></textarea>
+  <button id="submit" type="submit">Создать публикацию</button>
+  <p id="form-status" role="status"></p>
+  <p id="result"></p>
+</form>
+  </main>
+</body>
+</html>

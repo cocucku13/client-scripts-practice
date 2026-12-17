@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Безопасная доска комментариев</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main>
+    <h1>Безопасная доска комментариев</h1>
+<form id="comment-form" novalidate>
+  <label for="author">Имя (2–30 символов)</label><input id="author" required>
+  <label for="message">Комментарий (1–200 символов)</label><textarea id="message" required></textarea>
+  <button type="submit">Добавить</button>
+  <p id="error" role="alert"></p>
+</form>
+<p id="count" aria-live="polite"></p>
+<section id="comments" aria-label="Комментарии"></section>
+  </main>
+</body>
+</html>
